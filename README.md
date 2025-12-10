@@ -1,4 +1,4 @@
-# Geometric Unlearning (GU)
+# Geometric-disentanglement Unlearning
 
 This repository provides the official implementation of **Geometric-Disentanglement Unlearning (GU)**, a first-order theoretically grounded framework for machine unlearning in large language models. GU eliminates retain–forget interference by projecting forgetting updates onto the **retain-orthogonal subspace under the optimizer-induced metric** (optimizer geometry).
 
