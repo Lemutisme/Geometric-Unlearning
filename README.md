@@ -21,7 +21,7 @@ The update direction $g_f^\perp$:
 * provides the **steepest feasible forgetting direction** under a trust-region constraint,
 * and yields **provable monotonicity** of the retain objective.
 
-Implementation is in https://github.com/Lemutisme/geo-unlearning.git. Please clone this repo.
+Implementation is in https://github.com/Lemutisme/geo-unlearning.git. Please clone this repo and checkout `dev` branch.
 
 
 ## Repository Structure
